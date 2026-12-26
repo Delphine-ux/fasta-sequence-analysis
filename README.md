@@ -64,5 +64,3 @@ Nucleotide composition is calculated using Python's Counter function.
 
 FASTA sequences are parsed using Biopython's SeqIO module.
 
-## Author
-M.Sc. Bioinformatics
